@@ -3,6 +3,8 @@
 Code and data for the paper **"Latin squares whose rows are arithmetic progressions"**
 by Madjid Mirzavaziri and Daniel Yaqubi.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25623191.svg)](https://doi.org/10.5281/zenodo.25623191)
+
 An *arithmetic Latin square* of order n is a Latin square whose rows are arithmetic
 progressions modulo n: row c is `c, c+a(c), c+2a(c), ...` with a(c) a unit mod n.
 R(n) is the number of reduced ones. The sequence begins
